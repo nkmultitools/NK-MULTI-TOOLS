@@ -1,0 +1,343 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8"></meta>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"></meta>
+  <meta content="NK Multi Tools Hub – Convert, calculate, compress, and simplify your everyday tasks. A free all-in-one multi-tools website for students, developers, and professionals." name="description"></meta>
+  <meta content="multi tools, online calculator, PDF tools, image converter, text tools, free tools, nk multi tools hub" name="keywords"></meta>
+  <meta content="NK Multi Tools Hub" name="author"></meta>
+  <title>NK Multi Tools Hub | Free Online Tools</title>
+  <style>
+    /* 🌌 Global Theme */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000; /* Pure Black Background */
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* 🌈 Logo Gradient */
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 6s linear infinite;
+}
+
+@keyframes rainbow {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+/* 🔝 Header */
+header {
+  background: #0a1a2f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.8);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #b0d4ff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #4da6ff;
+  text-shadow: 0px 0px 10px #4da6ff;
+}
+
+/* 🌟 Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #001f3f, #003366, #000);
+  border-bottom: 1px solid #004080;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #66b3ff;
+  text-shadow: 0px 0px 15px #007bff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 15px 0;
+  color: #cce6ff;
+}
+
+.hero .btn {
+  background: #0066ff;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0px 0px 15px #0066ff;
+}
+.hero .btn:hover {
+  background: #0047b3;
+  box-shadow: 0px 0px 20px #1a75ff, 0px 0px 30px #66b3ff;
+}
+
+/* 🔍 Search Bar */
+.search-bar input {
+  width: 80%;
+  max-width: 500px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin: 30px auto;
+  display: block;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.6);
+}
+
+/* 📦 Tool Sections */
+section {
+  padding: 50px 20px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  color: #4da6ff;
+  margin-bottom: 10px;
+  text-shadow: 0px 0px 10px #004080;
+}
+
+section p {
+  color: #b3d9ff;
+  margin-bottom: 25px;
+}
+
+/* 🧩 Tool Cards */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.tool-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.4s;
+  box-shadow: 0px 0px 15px rgba(0,153,255,0.2);
+  backdrop-filter: blur(10px);
+}
+
+.tool-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 0px 20px #0099ff, 0px 0px 40px #004080;
+}
+
+.tool-card h3 {
+  margin-bottom: 12px;
+  color: #80c1ff;
+}
+
+.tool-card p {
+  font-size: 0.9rem;
+  color: #d9f0ff;
+  margin-bottom: 15px;
+}
+
+.tool-card .btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #007bff;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+.tool-card .btn:hover {
+  background: #0059b3;
+  box-shadow: 0px 0px 20px #1a75ff;
+}
+
+/* 🦶 Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a1a2f;
+  color: #99ccff;
+  font-size: 0.9rem;
+  border-top: 1px solid #004080;
+}
+footer a {
+  color: #66b3ff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NK Multi Tools Hub</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#tools">Tools</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Your Daily Tools, All in One Place</h1>
+    <p>Convert, calculate, compress, and simplify your everyday tasks — fast and free.</p>
+    <a class="btn" href="#tools">Explore Tools</a>
+  </section>
+
+  <div class="search-bar">
+    <input id="search" onkeyup="searchTools()" placeholder="Search a tool…" type="text" />
+  </div>
+
+  <!-- 🖼 Image Tools -->
+  <section>
+    <h2>🖼 Image Tools</h2>
+    <p>Quickly edit, convert, and optimize your images.</p>
+    <div class="tools-grid">
+      <div class="tool-card"><h3>Image Converter</h3><p>Convert images between formats.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Image Compressor</h3><p>Reduce image size without losing quality.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Image Resizer</h3><p>Resize images to custom dimensions.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Image Cropper</h3><p>Crop images easily online.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Image to Text (OCR)</h3><p>Extract text from images.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Image Rotator/Flipper</h3><p>Rotate or flip images instantly.</p><a class="btn" href="#">Use Tool</a></div>
+    </div>
+  </section>
+
+  <!-- 📄 Document Tools -->
+  <section>
+    <h2>📄 Document Tools</h2>
+    <p>Handle PDF and documents with ease.</p>
+    <div class="tools-grid">
+      <div class="tool-card"><h3>PDF to Word / Word to PDF</h3><p>Convert between PDF and Word.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>PDF Compressor</h3><p>Compress PDF files size.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>PDF Merger &amp; Splitter</h3><p>Merge or split PDF documents.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Document Converter</h3><p>Convert DOC, TXT, PPT, etc.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>PDF Lock/Unlock</h3><p>Secure or unlock PDFs.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>eSign PDF</h3><p>Sign PDFs online.</p><a class="btn" href="#">Use Tool</a></div>
+    </div>
+  </section>
+
+  <!-- 🧮 Calculator Tools -->
+  <section>
+    <h2>🧮 Calculator Tools</h2>
+    <p>Smart calculators for every need.</p>
+    <div class="tools-grid">
+      <div class="tool-card"><h3>Scientific Calculator</h3><p>Advanced math functions.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Percentage Calculator</h3><p>Find percentages easily.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Age Calculator</h3><p>Calculate exact age.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>BMI Calculator</h3><p>Check Body Mass Index.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Loan EMI Calculator</h3><p>Calculate EMI easily.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>GST Calculator</h3><p>Compute GST amount.</p><a class="btn" href="#">Use Tool</a></div>
+      <div class="tool-card"><h3>Currency Converter</h3><p>Convert global currencies.</p><a class="btn" href="#">Use Tool</a></div>
+    </div>
+  </section>
+   <!-- 🌍 SEO & Marketing Tools -->
+  <section>
+    <h2>🌍 SEO &amp; Marketing Tools</h2>
+    <p>Optimize your website content for better rankings.</p>
+    <div class="tools-grid">
+      <div class="tool-card">
+        <h3>Keyword Density Checker</h3>
+        <p>Analyze keyword frequency in your text.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Meta Tag Analyzer</h3>
+        <p>Check SEO meta tags for your site.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Word Counter</h3>
+        <p>Count words and characters instantly.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🛠️ Utility Tools -->
+  <section>
+    <h2>🛠️ Utility Tools</h2>
+    <p>Everyday essential utilities in one place.</p>
+    <div class="tools-grid">
+      <div class="tool-card">
+        <h3>QR Code Generator &amp; Scanner</h3>
+        <p>Create and scan QR codes instantly.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Barcode Generator</h3>
+        <p>Generate barcodes quickly online.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>UUID Generator</h3>
+        <p>Create unique random UUIDs.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Unit Converter</h3>
+        <p>Convert units like length, weight, etc.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Time Zone Converter</h3>
+        <p>Check time across multiple zones.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+      <div class="tool-card">
+        <h3>Random Number/Password Generator</h3>
+        <p>Generate random numbers and secure passwords.</p>
+        <a class="btn" href="#">Use Tool</a>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- बाकी Categories भी इसी Style में Add होंगे -->
+  <!-- 🔤 Text Tools -->
+  <!-- 🎉 Fun & Games Tools -->
+  <!-- 🌐 Web/Developer Tools -->
+  <!-- 🎨 Color Tools -->
+  <!-- 🌍 SEO Tools -->
+  <!-- 🛠️ Utility Tools -->
+
+  <footer id="contact">
+    <p><strong>NK Multi Tools Hub</strong> – Simplifying your digital life.</p>
+    <p>Contact: <a href="mailto:karanforbusiness022@gmail.com">karanforbusiness022@gmail.com</a></p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+  </footer>
+
+  <script>
+    function searchTools() {
+      let input = document.getElementById('search').value.toLowerCase();
+      let tools = document.querySelectorAll('.tool-card');
+      tools.forEach(tool => {
+        let text = tool.innerText.toLowerCase();
+        tool.style.display = text.includes(input) ? "" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
